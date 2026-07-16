@@ -1,6 +1,6 @@
 # Servo Motor Face Tracker (OpenCV + MediaPipe + Arduino)
 
-A pan-tilt camera rig that tracks a person's face using computer vision and moves
+A pan tilt camera rig that tracks a person's face using computer vision and moves
 two servo motors (yaw and pitch) via serial communication with an Arduino.
 Tracking is toggled on/off with a **thumbs-up gesture**.
 
